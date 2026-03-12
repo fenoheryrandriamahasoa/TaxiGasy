@@ -1,0 +1,121 @@
+############################################
+# General
+############################################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.cache
+
+############################################
+# Environment Variables
+############################################
+.env
+.env.*
+*.env
+
+############################################
+# Visual Studio / .NET
+############################################
+.vs/
+.vscode/
+.idea/
+
+bin/
+obj/
+out/
+TestResults/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+*.VisualState.xml
+*.vsp
+*.vspx
+*.psess
+*.pidb
+*.svclog
+
+############################################
+# ASP.NET Core Secrets
+############################################
+appsettings.Development.json
+secrets.json
+
+############################################
+# NuGet
+############################################
+*.nupkg
+packages/
+.nuget/
+
+############################################
+# Build Output
+############################################
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+############################################
+# Flutter / Dart
+############################################
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+
+############################################
+# Flutter Generated Files
+############################################
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.metadata
+
+############################################
+# Android
+############################################
+android/.gradle/
+android/local.properties
+android/app/build/
+
+############################################
+# iOS
+############################################
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/
+
+############################################
+# macOS
+############################################
+macos/Flutter/ephemeral/
+
+############################################
+# Windows
+############################################
+windows/flutter/ephemeral/
+
+############################################
+# Linux
+############################################
+linux/flutter/ephemeral/
+
+############################################
+# Coverage
+############################################
+coverage/
+
+############################################
+# Firebase
+############################################
+firebase-debug.log
+firestore-debug.log
